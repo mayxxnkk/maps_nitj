@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - MAPS NIT Jalandhar</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        .main-container {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            max-width: 820px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+        }
+
+        .login-box {
+            flex: 1;
+            padding: 44px 36px;
+            background: #366dc5;
+        }
+
+        .login-box h2 {
+            color: white;
+            font-size: 1.4rem;
+            margin-bottom: 6px;
+        }
+
+        .login-box form input {
+            display: block;
+            width: 100%;
+            padding: 12px 14px;
+            margin: 14px 0;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .login-box form input:focus {
+            box-shadow: 0 0 0 3px rgba(54,197,173,0.5);
+        }
+
+        .login-box form button {
+            width: 100%;
+            padding: 12px;
+            background: #36c5ad;
+            border: none;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 4px;
+            transition: background 0.2s;
+        }
+
+        .login-box form button:hover { background: #2aa896; }
+
+        .error-msg {
+            color: #ffcccc;
+            font-size: 0.88rem;
+            margin-top: 10px;
+            min-height: 20px;
+        }
+
+        .signup-link {
+            margin-top: 16px;
+            color: rgba(255,255,255,0.85);
+            font-size: 0.9rem;
+        }
+
+        .signup-link a {
+            color: #36c5ad;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .info-box {
+            flex: 1;
+            background: #2a56a0;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 44px 30px;
+        }
+
+        .info-box h1 {
+            font-size: 2.8rem;
+            letter-spacing: 4px;
+            margin-bottom: 6px;
+        }
+
+        .info-box h3 {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            opacity: 0.85;
+            margin-bottom: 20px;
+        }
+
+        .info-box p {
+            font-size: 0.92rem;
+            line-height: 1.65;
+            opacity: 0.9;
+            max-width: 280px;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0; align-items: stretch; }
+            .main-container { flex-direction: column; border-radius: 0; box-shadow: none; min-height: 100vh; }
+            .info-box { display: none; }
+            .login-box { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; padding: 40px 24px; }
+            .login-box h2 { text-align: center; font-size: 1.5rem; margin-bottom: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+
+        <!-- Login Form -->
+        <div class="login-box">
+            <h2>Login to Your Account</h2>
+            <form id="loginForm" method="POST" action="/auth/login">
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Sign In</button>
+            </form>
+            <div class="error-msg" id="errorMsg"></div>
+            <div class="signup-link">
+                <p>Don't have an account? <a href="/signup">Sign Up</a></p>
+            </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="info-box">
+            <h1>MAPS</h1>
+            <h3>NIT JALANDHAR</h3>
+            <p>An interactive navigation tool for NIT Jalandhar, enabling students, faculty, and visitors to easily locate buildings, facilities, and key campus spots.</p>
+        </div>
+
+    </div>
+</body>
+</html>

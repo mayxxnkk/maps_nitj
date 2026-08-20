@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f5f5;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+/* ── Login page two-column layout ── */
+.main-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 860px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.login-container {
+    flex: 1;
+    background-color: #366dc5;
+}
+
+/* Left panel — form */
+.login-box {
+    padding: 40px 36px;
+    width: 100%;
+    background: #366dc5;
+    color: white;
+}
+
+.login-box h2 {
+    color: white;
+    margin-bottom: 8px;
+    font-size: 1.4rem;
+}
+
+/* Right panel — info */
+.login-box2 {
+    text-align: center;
+    width: 100%;
+    color: white;
+    background: #2a56a0;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.login-box2 h1 {
+    font-size: 2.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 6px;
+}
+
+.login-box2 h3 {
+    font-size: 1rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}
+
+.login-box2 p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.9;
+    max-width: 280px;
+}
+
+/* ── Form elements ── */
+form input {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin: 14px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    background: #fff;
+    color: #333;
+}
+
+form input:focus {
+    box-shadow: 0 0 0 3px rgba(54, 197, 173, 0.5);
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #36c5ad;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 6px;
+    transition: background 0.2s;
+}
+
+form button:hover {
+    background-color: #2aa896;
+}
+
+/* ── Links ── */
+.signup-link {
+    margin-top: 16px;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.9rem;
+}
+
+.signup-link a,
+.login-box p a {
+    color: #36c5ad;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-box p {
+    margin-top: 16px;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.9rem;
+}
+
+/* ── Signup page single-column ── */
+.signup-page body {
+    padding: 20px;
+}
+
+/* ── Mobile responsive ── */
+@media (max-width: 640px) {
+    body {
+        padding: 0;
+        align-items: stretch;
+    }
+
+    .main-container {
+        flex-direction: column;
+        border-radius: 0;
+        min-height: 100vh;
+        box-shadow: none;
+    }
+
+    /* Hide the info panel on small screens, show form only */
+    .login-container:last-child {
+        display: none;
+    }
+
+    .login-container:first-child {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    .login-box {
+        padding: 40px 24px;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .login-box h2 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    /* Signup page on mobile */
+    .login-container.signup-container {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        width: 100%;
+    }
+}
+
+@media (min-width: 641px) and (max-width: 860px) {
+    .main-container {
+        max-width: 98vw;
+    }
+
+    .login-box {
+        padding: 30px 24px;
+    }
+
+    .login-box2 h1 {
+        font-size: 2rem;
+    }
+}

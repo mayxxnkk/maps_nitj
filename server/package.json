@@ -1,0 +1,20 @@
+{
+  "name": "maps-nitj-server",
+  "version": "1.0.0",
+  "description": "MAPS NIT Jalandhar - Express backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "16.4.5",
+    "express": "4.19.2",
+    "express-session": "1.18.0",
+    "mysql2": "3.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.4"
+  }
+}
