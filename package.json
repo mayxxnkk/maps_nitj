@@ -1,0 +1,12 @@
+{
+  "name": "maps-nitj",
+  "version": "1.0.0",
+  "description": "MAPS NIT Jalandhar - Campus Navigation",
+  "scripts": {
+    "start": "node server/index.js",
+    "install-deps": "cd server && npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
